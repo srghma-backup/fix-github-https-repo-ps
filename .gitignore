@@ -1,0 +1,5 @@
+output
+result
+.psc-package/*
+.psc-ide-port
+.spago
